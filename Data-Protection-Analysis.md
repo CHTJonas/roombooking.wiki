@@ -1,4 +1,3 @@
-# Data protection analysis for the new *ADC Room Booking System*
 The ADC has commissioned a new online web-based system to manage the booking of its rehearsal spaces. This document examines and considers the safeguards for protection of personal information necessitated in such a system.
 
 ## The General Data Protection Regulation
